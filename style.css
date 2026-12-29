@@ -1,0 +1,14 @@
+:root { color-scheme: light; }
+body { margin: 0; font: 18px/1.6 Georgia, "Times New Roman", serif; color: #2b1b22;
+  background: linear-gradient(#002880, #0a4fa0 340px, #fff8ea 340px); }
+main { max-width: 680px; margin: 40px auto 0; padding: 36px 40px 28px; background: #fff8ea;
+  border-radius: 18px; box-shadow: 0 8px 30px rgba(0, 0, 0, .25); }
+.logo { display: block; width: 180px; height: 180px; margin: -110px auto 8px; border-radius: 50%;
+  border: 5px solid #f4be50; background: #fff; }
+h1 { margin: 0; text-align: center; color: #3a081a; font-size: 2.3em; }
+h2 { margin: 1.6em 0 .3em; color: #3a081a; font-size: 1.25em; }
+.tag { margin: 0 0 1.2em; text-align: center; color: #8a5a1c; font-style: italic; }
+.links { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: center; }
+a { color: #0a4fa0; }
+footer { padding: 24px; text-align: center; color: #8a6a5a; font-size: .85em; }
+@media (max-width: 600px) { main { margin: 80px 12px 0; padding: 24px 20px; } }
